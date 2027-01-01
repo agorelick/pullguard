@@ -1,10 +1,10 @@
 {
-    "author": "agorelick@gmail.com",
+    "author": "Alex Gorelick",
     "dependencies": {},
     "keywords": [],
     "name": "pull-guard",
     "pebble": {
-        "displayName": "Pull Guard - stop your hair pulling",
+        "displayName": "Pull Guard - Monitor your hair pulling!",
         "enableMultiJS": true,
         "manifestVersion": 2,
         "messageKeys": [],
@@ -12,7 +12,8 @@
         "resources": {
             "media": [
                 {
-                    "file": "images/MENU_ICON",
+                    "file": "images/menu_icon.png",
+                    "menuIcon": true,
                     "name": "MENU_ICON",
                     "targetPlatforms": null,
                     "type": "bitmap"
