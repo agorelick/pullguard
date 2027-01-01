@@ -2,17 +2,33 @@
     "author": "agorelick@gmail.com",
     "dependencies": {},
     "keywords": [],
-    "name": "pullguard",
+    "name": "pull-guard",
     "pebble": {
-        "displayName": "pullguard",
+        "displayName": "Pull Guard - stop your hair pulling",
         "enableMultiJS": true,
         "manifestVersion": 2,
         "messageKeys": [],
         "projectType": "native",
         "resources": {
-            "media": []
+            "media": [
+                {
+                    "file": "images/MENU_ICON",
+                    "name": "MENU_ICON",
+                    "targetPlatforms": null,
+                    "type": "bitmap"
+                }
+            ]
         },
         "sdkVersion": "3",
+        "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "emery",
+            "gabbro",
+            "flint"
+        ],
         "usesPermissions": [],
         "uuid": "1bfa268e-4c08-4fac-a984-d8ee1271f9c9",
         "watchapp": {
