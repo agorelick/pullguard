@@ -1,0 +1,23 @@
+{
+    "author": "agorelick@gmail.com",
+    "dependencies": {},
+    "keywords": [],
+    "name": "pullguard",
+    "pebble": {
+        "displayName": "pullguard",
+        "enableMultiJS": true,
+        "manifestVersion": 2,
+        "messageKeys": [],
+        "projectType": "native",
+        "resources": {
+            "media": []
+        },
+        "sdkVersion": "3",
+        "usesPermissions": [],
+        "uuid": "1bfa268e-4c08-4fac-a984-d8ee1271f9c9",
+        "watchapp": {
+            "watchface": false
+        }
+    },
+    "version": "1.0.0"
+}
